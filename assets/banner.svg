@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="nnotjune — python &amp; luau developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset="0.45" stop-color="#2a0a1d"/>
+      <stop offset="0.8" stop-color="#82275f"/>
+      <stop offset="1" stop-color="#d44d99"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d44d99" stop-opacity="0"/>
+      <stop offset="0.6" stop-color="#d44d99" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f18dbe" stop-opacity="0.6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#f18dbe" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#f18dbe" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="240" fill="url(#bg)"/>
+  <rect width="1200" height="240" fill="url(#glow)"/>
+  <path d="M0 200 C 240 160, 420 238, 660 204 S 1020 150, 1200 186 L1200 240 L0 240 Z" fill="url(#wave)"/>
+  <path d="M0 222 C 260 196, 480 246, 760 222 S 1060 192, 1200 210 L1200 240 L0 240 Z" fill="#000" fill-opacity="0.55"/>
+  <text x="600" y="118" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="800" fill="#fff7fb" letter-spacing="-1.5">nnotjune<tspan fill="#d44d99">.</tspan></text>
+  <text x="600" y="162" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#ffc1df">python &amp; luau developer · discord bots · roblox games · tools</text>
+</svg>
