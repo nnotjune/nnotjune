@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=D44D99&center=true&vCenter=true&width=520&lines=python+%26+luau+developer;discord+bots%2C+automation+and+apis;roblox+games+and+gameplay+systems;from+the+netherlands" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=B3AB97&center=true&vCenter=true&width=520&lines=python+%26+luau+developer;discord+bots%2C+automation+and+apis;roblox+games+and+gameplay+systems;from+the+netherlands" alt="typing intro" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nnotjune&label=profile%20views&color=d44d99&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/nnotjune?label=followers&style=flat&color=d44d99&logo=github" alt="followers" />
+  <img src="https://komarev.com/ghpvc/?username=nnotjune&label=profile%20views&color=686155&style=flat" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/nnotjune?label=followers&style=flat&color=686155&logo=github" alt="followers" />
 </p>
 
 ## about
